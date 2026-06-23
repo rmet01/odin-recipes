@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(204, 204, 204);
+    background-color: rgb(254, 196, 196);
     margin: 0;
 }
 
@@ -11,6 +11,16 @@ img{
 p{
     text-align: center;
     font-family: Arial, Helvetica, sans-serif;
+}
+
+li{
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 20px 20px;
+    color:white
+}
+
+ul li{
+    list-style:none
 }
 
 .header{
@@ -28,7 +38,7 @@ p{
     background-color: rgb(23, 23, 23);
     width: 400px;
     margin: 40px auto;
-    padding: 20px;
+    padding: 10px;
 
 }
 
@@ -43,15 +53,8 @@ p{
 
 
 a:visited{
-    color:rgb(255, 250, 150)
+    color:rgb(254, 196, 196)
 }
 
-.list{
-    font-family:Arial, Helvetica, sans-serif;
-    margin: 20px 20px;
-    color:white
-}
 
-.nobullet{
-    list-style:none
-}
+
