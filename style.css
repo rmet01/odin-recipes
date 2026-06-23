@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(204, 204, 204);
+    margin: 0;
+}
+
+img{
+    display:block;
+    margin: auto;
+}
+
+p{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.header{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:14px;
+    background-color: rgb(23, 23, 23);
+    color:white;
+    top: 0;
+    padding:8px;
+    text-align: left;
+    
+}
+
+.card{
+    background-color: rgb(23, 23, 23);
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+
+}
+
+
+.title{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    color:white
+}
+
+
+a:visited{
+    color:rgb(255, 250, 150)
+}
+
+.list{
+    font-family:Arial, Helvetica, sans-serif;
+    margin: 20px 20px;
+    color:white
+}
+
+.nobullet{
+    list-style:none
+}
